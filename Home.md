@@ -27,7 +27,7 @@ The expected outcome of this study includes a paper, infographics, and interacti
 ![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/0212dc9adfb09178c4ed770012c0dbe6b9e9508f/Project%20Ideas.jpg)
 
 ## Concept Development
-https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/35d0b9281557d81217a067033378109f980a6202/Concept%20Development_revised.jpg
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/35d0b9281557d81217a067033378109f980a6202/Concept%20Development_revised.jpg)
 
 ## Project Brief
 After the Independence of India in 1947, the state of Punjab was also divided in two parts. Its state capital, Lahore, became a part of Pakistan, and Punjab was left without a capital.
