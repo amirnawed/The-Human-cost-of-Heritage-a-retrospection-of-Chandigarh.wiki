@@ -1,3 +1,9 @@
+# The Human Cost of Heritage: a retrospection of Chandigarh, the City Beautiful
+A story by [**Amir Nawed**](https://www.amirnawed.com/), guided by [**Prof. Seema Krishnakumar**](https://seemakk.com/)
+3rd Semester Academic Project
+Master of Design 2nd year
+Department of Design, Indian Institute of Technology, Hyderabad
+
 # Introduction
 After the Independence of India in 1947, the state of Punjab was also divided in two parts. Its state capital, Lahore, became a part of Pakistan, and Punjab was left without a capital.
 Jawaharlal Nehru, the Prime Minister of India with Punjab State Government approached the french architect, Le Corbusier to design and plan the new city of Chandigarh, to be a milestone to a modern independent Indian city and its architecture.
