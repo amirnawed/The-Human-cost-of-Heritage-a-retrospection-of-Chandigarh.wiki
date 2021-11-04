@@ -202,7 +202,7 @@ Go through the story below to see it in action.
 
 
 # Final Outcome
-## Click on the link to see read the story
+## Click on the link to read the story
 [The Human Cost of Heritage: a retrospection of Chandigarh](https://arcg.is/0O4iOC0)
 
 
