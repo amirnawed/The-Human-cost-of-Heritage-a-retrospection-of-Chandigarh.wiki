@@ -21,4 +21,4 @@ The expected outcome of this study includes a paper, infographics, and interacti
 
 
 # Process
-![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/1104a30fb464fc82acbb4d99bd00113622db597c/Chandigarh_%20a%20restrospective%20-%20Frame%209.jpg)
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/7b867d562ad90211f5fb9f57f0613470e71ce71f/Chandigarh_%20a%20restrospective%20-%20Frame%209.jpg)
