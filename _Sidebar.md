@@ -1,2 +1,0 @@
-1. [Home](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/wiki)
-2. [Process](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/wiki/1.-Process)
