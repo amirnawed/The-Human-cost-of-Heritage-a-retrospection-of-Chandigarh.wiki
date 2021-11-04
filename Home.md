@@ -194,10 +194,20 @@ During the last 6 decades (1951-2011), Chandigarh has witnessed a population inc
 ![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Infomation%20Architecture%202.jpg)
 
 
+# ArcGIS StoryMaps Process
+I have used the [ArcGIS Story Maps](https://storymaps.arcgis.com/) platform provided by [ESRI](https://www.esri.com/en-us/home) to create the interactive narrative story that you are going to read. The platform has many mediums which you can choose and create a long-form story by putting together assets o your choice. It allows the use of texts, maps, photos, videos, and audio acting together to piece a beautiful narrative.
+Some of the interactions that I have used in my story are the Map Tours, Side-car and Slideshows.
+
+Go through the story below to see it in action.
+
 
 # Final Outcome
+## Click on the link to see read the story
 [The Human Cost of Heritage: a retrospection of Chandigarh](https://arcg.is/0O4iOC0)
 
 
+### Acknowledgements
+I would like to thank the Department of Design, IIT Hyderabad for giving me the opportunity to work on this project. And most of all, I would like to thank Prof. Seema Krishnakumar for her continuous guidance and support during this project. The project research and final outcome would not have been possible without her guidance. 
+
 ### Disclaimer
-This project was done as part of Master of Design program at Department of Design, Indian Institute of Technology, Hyderabad by Amir Nawed, guided by Prof. Seema Krishnakumar. All the images are used under Creative Commons Licence unless stated otherwise with credits given in the image sources. The intention of this documentation is for academic purposes only.
+This project was done as part of the Master of Design program at the Department of Design, Indian Institute of Technology, Hyderabad by Amir Nawed, guided by Prof. Seema Krishnakumar. All the images are used under Creative Commons Licence unless stated otherwise with credits given in the image sources. The intention of this documentation is for academic purposes only.
