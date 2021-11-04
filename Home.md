@@ -18,3 +18,7 @@ The primary targeted audience for this project are the community of architects, 
 The secondary target audience audience is going to be the people of Chandigarh, and the tourists visiting the city, as it will give them a different perspective on the ‘City Beautiful’, and in turn encourage them to be more aware of the policies and plans made on the governance level.
 
 The expected outcome of this study includes a paper, infographics, and interactive media.
+
+
+# Process
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/1104a30fb464fc82acbb4d99bd00113622db597c/Chandigarh_%20a%20restrospective%20-%20Frame%209.jpg)
