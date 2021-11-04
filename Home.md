@@ -173,3 +173,22 @@ During the last 6 decades (1951-2011), Chandigarh has witnessed a population inc
 
 
 # Personas
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Personas%201.jpg)
+
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Personas%202.jpg)
+
+# Information Architecure
+## Iteration 1
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Infomation%20Architecture%201.jpg)
+
+## Iteration 2
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Infomation%20Architecture%202.jpg)
+
+
+
+# Final Outcome
+[The Human Cost of Heritage: a retrospection of Chandigarh](https://arcg.is/0O4iOC0)
+
+
+### Disclaimer
+This project was done as part of Master of Design program at Department of Design, Indian Institute of Technology, Hyderabad by Amir Nawed, guided by Prof. Seema Krishnakumar. All the images are used under Creative Commons Licence unless stated otherwise with credits given in the image sources. The intention of this documentation is for academic purposes only.
