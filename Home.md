@@ -64,3 +64,112 @@ Rather than simply fill in the gaps of the incomplete master plan, Le Corbusier 
 
 Albert Mayer's Initial Masterplan of Chandigarh
 ![](https://archimaps.tumblr.com/post/9874619304/albert-mayers-masterplan-of-chandigarh-as)
+[Image Source](https://archimaps.tumblr.com/post/9874619304/albert-mayers-masterplan-of-chandigarh-as)
+
+# Le Corbusier's Masterplan
+'The Master plan prepared by Le Corbusier was broadly similar to the one prepared by the team of planners led by Albert Mayer and Mathew Novicki except that the shape of the city plan was modified from one with a curving road network to a rectangular shape with a gridiron pattern for the fast traffic roads, besides reducing its area for the reason of economy. The city plan was conceived as post-war ‘Garden City’ wherein vertical and high-rise buildings were ruled out, keeping in view the socio economic-conditions and living habits of the people.
+
+Due to economic constraints, the master plan was to be realized in two phases, catering to a total population of half a million. Phase-I consisting of 30 low-density sectors spread over an area of 9000 acres (Sector 1 to 30) for 1,50,000 people whereas Phase-II consisting of 17 considerably high density Sectors ( Sectors 31 to 47) spread over an area of 6000 acres for a population of 3,50,000.
+
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/d721bf0c177ba9ef221c6b9ad812f06bc7e72ee0/Le%20Corb%20Masterplan%201.jpg)
+[Image Source](http://www.fondationlecorbusier.fr/corbuweb/morpheus.aspx?sysId=13&IrisObjectId=6286&sysLanguage=en-en&itemPos=174&itemCount=215&sysParentId=65&sysParentName=)
+
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Le%20Corb%20Masterplan%202.jpg)
+[Image Source](http://www.fondationlecorbusier.fr/corbuweb/morpheus.aspx?sysId=13&IrisObjectId=6286&sysLanguage=en-en&itemPos=174&itemCount=215&sysParentId=65&sysParentName=)
+
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Le%20Corb%20Masterplan%203.jpg)
+[Image Source](http://www.fondationlecorbusier.fr/corbuweb/morpheus.aspx?sysId=13&IrisObjectId=6286&sysLanguage=en-en&itemPos=174&itemCount=215&sysParentId=65&sysParentName=)
+
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Le%20Corb%20Masterplan%204.jpg)
+[Image Source](http://www.fondationlecorbusier.fr/corbuweb/morpheus.aspx?sysId=13&IrisObjectId=6286&sysLanguage=en-en&itemPos=174&itemCount=215&sysParentId=65&sysParentName=)
+
+## Sector Based Planning Units
+The primary module of city’s design is a Sector, a neighborhood unit of size 800 meters x 1200 meters. It is a self-sufficient unit having shops, school, health centers and places of recreations and worship. The population of a sector varies between 3000 and 20000 depending upon the sizes of plots and the topography of the area. The shops are located along the V4 street (shopping street), which runs North-West to South-East across the sector. Every sector is introvert in character and permits only 4 vehicular entries into its interior.
+The shopping street of each sector is linked to the shopping street of the adjoining sectors thus forming one long, continuous ribbon like shopping street. The central green of each Sector also stretches to the green of the next sector
+
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Typical%20Sector.png)
+
+## Le Modulor: the Modulor Man
+Most of the buildings are cubical shaped and subdivided geometrically with significance of proportion, scale and detail. The Chandigarh city is planned to human scale.
+* Head-Capitol (Place of Power) (Sector 1)
+* Heart-The City Center (Sector 17)
+* Stomach-The Commercial Area
+* Arms-University and Industrial Zone
+* Lungs-Leisure Valley & Open Spaces
+* Arteries-Network of Roads, the 7Vs
+
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Le%20Modular.png)
+[Reference](https://planningtank.com/master-plan/chandigarh-master-plan)
+
+
+## Road Network
+The roads of the city were classified in seven categories of 7 Vs system.
+* V-1 Fast roads connecting Chandigarh to various other towns
+* V-2 Arterial roads
+* V-3 Fast vehicular roads
+* V-4 Free flowing shopping streets
+* V-5 Sector circulation roads
+* V-6 Access roads to houses
+* V-7 Footpaths and cycle tracks
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Road%20Network.png)
+
+
+## Salient Features of Chandigarh's Master Plan
+* The originally planned population of one sector varied between 3000 and 20,000 depending upon the plot size, the area’s topography, and other urban- design considerations.
+* The city is Planned into a cellular system of sectors based on the concept of a neighborhood unit.
+* Each sector (except sectors 1 to 6, 12, 14, 17, and 26) have a size of 800m x 1200m which was determined on the parameter of providing all amenities i.e. shops, schools, health centers and places of recreation and worship within a 10-minute walking distance of the residents.
+* Every sector is introvert in character and only permits four vehicular entries into its interior to provide a calm, undisturbed and peaceful environment which is conducive to the enrichment of life
+* Sector size – 800m x 1200 m determined by maximum of a 10-minute walk from various facilities.
+* Introvert planning with sealing walls along main roads so that there are no disturbances by fast vehicular traffic outside.
+* Prominence on family life and community living
+* Schools along green belts safe for children, dispensaries, shopping, community centers, centrally located at a distance of 10 minutes’ walk and bus stops on main road within walking distance.
+* Parks within 300m
+* Winding profile of the V4/V5 to enable slow carriageways Comfortable vehicular and pedestrian access right to the doorstep of the house Inter-sectoral connectivity along NS green belts
+
+
+## Concepts used in masterplanning
+**Green City:** Planned as a Green City with abundant open spaces, ensuring that every dwelling has its adequate share of three elements of Sun, Space and rich greens. Location of green belt was in north south direction to link all sectors with the Shivalik range of hills and mountains.
+
+**Connectivity Pattern 7vs:** A well-defined hierarchy of Circulation based on Le Corbusier’s V7s road-system designed to lead traffic into the city and to distribute it right until the dwelling unit. Marg refers to the important avenues (V2), while Paths were referred to less important streets (V3).
+
+**Low-Rise Development:** The city is planned as a low-rise, it has developed on these stated principles and, even after sixty years of its inception it still retains the original concept to a very large extent.
+
+**Hierarchical Distribution Of Population:** Hierarchical distribution of population with the density lowest in the northern part of the city and gradually increasing towards the southern part.
+Pure Land-use Planning: While detailing out the land-use distribution, the major principle adopted in the Master Plan was to allocate different areas for living, working, trade and commerce, industry etc. Accordingly, the sectors were designated for residential, commercial & industrial and institutional uses.
+
+**Order In The Plan:** Underlying concept of order is reflected in the entire plan and in its various components, there is a peculiar order in the hierarchy of its various land uses and their designated location which include hierarchy of circulation system, commercial center, health facilities, educational facilities, open spaces, living units, infrastructural services, and extent and nature of architectural control.
+
+
+
+## Major Problems in recent years
+* Enormous Population growth in and adjoining areas of the city.
+* Un-orderly distribution of population in different sectors of the city.
+* Need to de-congest the old city area.
+* Limited connectivity and circulation system within the city.
+* Regular Blockage in sewer system.
+* Lowering of the water Table.
+* Improper heritage and ecological conservation.
+* Problem of Parking in major areas.
+
+## Demography & Statistics
+### Population Data
+During the last 6 decades (1951-2011), Chandigarh has witnessed a population increase of more than forty-four times with the absolute population increasing from 24,261 in 1951 to 10,54,686 in 2011. As per the census of 2011, 10,25,682 (97.25%) of its population was urban and 29,004 (2.75%) was rural as compared to 82.80% urban and 17.20% rural in the year 1961
+
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Population.png)
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Population%20Projection.png)
+
+### Statistics
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Stats.png)
+
+
+
+## City Growth Map
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Growth_since_1950s%20(1).jpg)
+[Image Source](https://images.adsttc.com/media/images/58b1/14df/e58e/ce2b/4500/06fc/large_jpg/Growth_since_1950s.jpg?1488000180)
+
+## Housing Hierarchy Map
+![](https://github.com/amirnawed/The-Human-cost-of-Heritage-a-retrospection-of-Chandigarh/blob/main/Housing_Map%20(1).jpg)
+[Image Source](https://images.adsttc.com/media/images/58b1/14f6/e58e/ce4c/d100/0401/large_jpg/Housing_Map.jpg?1488000227)
+
+
+# Personas
